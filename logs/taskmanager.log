@@ -1,0 +1,98 @@
+2026-09-08T15:59:17.240+03:00  INFO 19568 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Starting ManagerTaskApplication using Java 26.0.1 with PID 19568 (C:\Users\Edi\IdeaProjects\Interview\ManagerTask\target\classes started by Edi in C:\Users\Edi\IdeaProjects\Interview\ManagerTask)
+2026-09-08T15:59:17.252+03:00 DEBUG 19568 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-09-08T15:59:17.254+03:00  INFO 19568 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-09-08T15:59:17.324+03:00  INFO 19568 --- [ManagerTask] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-09-08T15:59:17.325+03:00  INFO 19568 --- [ManagerTask] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-09-08T15:59:18.320+03:00  INFO 19568 --- [ManagerTask] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-08T15:59:18.386+03:00  INFO 19568 --- [ManagerTask] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 3 JPA repository interfaces.
+2026-09-08T15:59:19.034+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-09-08T15:59:19.047+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-08T15:59:19.048+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-09-08T15:59:19.100+03:00  INFO 19568 --- [ManagerTask] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1756 ms
+2026-09-08T15:59:19.326+03:00  INFO 19568 --- [ManagerTask] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-09-08T15:59:19.391+03:00  INFO 19568 --- [ManagerTask] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-09-08T15:59:19.930+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-08T15:59:19.962+03:00  INFO 19568 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-08T15:59:20.184+03:00  INFO 19568 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@171bae6f
+2026-09-08T15:59:20.187+03:00  INFO 19568 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-08T15:59:20.272+03:00  INFO 19568 --- [ManagerTask] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-09-08T15:59:21.553+03:00  INFO 19568 --- [ManagerTask] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-08T15:59:21.723+03:00  INFO 19568 --- [ManagerTask] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-08T15:59:21.828+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-08T15:59:21.990+03:00  WARN 19568 --- [ManagerTask] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-08T15:59:22.303+03:00  WARN 19568 --- [ManagerTask] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 28e1b929-57db-44ee-93b9-832186c48912
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-09-08T15:59:22.350+03:00  INFO 19568 --- [ManagerTask] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-09-08T15:59:22.554+03:00  INFO 19568 --- [ManagerTask] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-09-08T15:59:22.563+03:00  INFO 19568 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Started ManagerTaskApplication in 6.035 seconds (process running for 6.975)
+2026-09-08T16:01:19.249+03:00  INFO 19568 --- [ManagerTask] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-09-08T16:01:19.259+03:00  INFO 19568 --- [ManagerTask] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-09-08T16:01:19.265+03:00  INFO 19568 --- [ManagerTask] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-08T16:01:19.268+03:00  INFO 19568 --- [ManagerTask] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-09-08T16:01:19.273+03:00  INFO 19568 --- [ManagerTask] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-09-08T16:03:03.041+03:00  INFO 8216 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Starting ManagerTaskApplication using Java 26.0.1 with PID 8216 (C:\Users\Edi\IdeaProjects\Interview\ManagerTask\target\classes started by Edi in C:\Users\Edi\IdeaProjects\Interview\ManagerTask)
+2026-09-08T16:03:03.043+03:00 DEBUG 8216 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-09-08T16:03:03.044+03:00  INFO 8216 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-09-08T16:03:03.107+03:00  INFO 8216 --- [ManagerTask] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-09-08T16:03:03.107+03:00  INFO 8216 --- [ManagerTask] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-09-08T16:03:03.890+03:00  INFO 8216 --- [ManagerTask] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-08T16:03:03.950+03:00  INFO 8216 --- [ManagerTask] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 3 JPA repository interfaces.
+2026-09-08T16:03:04.477+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-09-08T16:03:04.490+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-08T16:03:04.491+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-09-08T16:03:04.538+03:00  INFO 8216 --- [ManagerTask] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1413 ms
+2026-09-08T16:03:04.725+03:00  INFO 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-09-08T16:03:04.801+03:00  INFO 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-09-08T16:03:05.320+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-08T16:03:05.355+03:00  INFO 8216 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-08T16:03:05.658+03:00  INFO 8216 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@174aeaab
+2026-09-08T16:03:05.660+03:00  INFO 8216 --- [ManagerTask] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-08T16:03:05.734+03:00  INFO 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-09-08T16:03:06.923+03:00  INFO 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-08T16:03:07.013+03:00  WARN 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
+2026-09-08T16:03:07.013+03:00  WARN 8216 --- [ManagerTask] [restartedMain] org.hibernate.orm.jdbc.warn              : constraint "uk6dotkott2kjsp8vw4d0m25fb7" of relation "users" does not exist, skipping
+2026-09-08T16:03:07.030+03:00  INFO 8216 --- [ManagerTask] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-08T16:03:07.117+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-08T16:03:07.333+03:00  WARN 8216 --- [ManagerTask] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-08T16:03:07.651+03:00  WARN 8216 --- [ManagerTask] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 8ee5471d-8587-41a1-8906-4126054a112a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-09-08T16:03:07.695+03:00  INFO 8216 --- [ManagerTask] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-09-08T16:03:07.890+03:00  INFO 8216 --- [ManagerTask] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-09-08T16:03:07.899+03:00  INFO 8216 --- [ManagerTask] [restartedMain] c.e.managertask.ManagerTaskApplication   : Started ManagerTaskApplication in 5.396 seconds (process running for 6.164)
+2026-09-08T17:28:50.882+03:00  WARN 8216 --- [ManagerTask] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m44s894ms262µs800ns).
+2026-09-08T22:32:04.453+03:00  WARN 8216 --- [ManagerTask] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h21m13s171ms837µs500ns).
+2026-09-08T23:40:44.471+03:00  INFO 8216 --- [ManagerTask] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-09-08T23:40:44.624+03:00  INFO 8216 --- [ManagerTask] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-09-08T23:40:44.793+03:00  INFO 8216 --- [ManagerTask] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-08T23:40:44.902+03:00  INFO 8216 --- [ManagerTask] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-09-08T23:40:44.928+03:00  INFO 8216 --- [ManagerTask] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
